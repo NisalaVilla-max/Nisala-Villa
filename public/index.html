@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="seoTitle">NISALA VILLA | Luxury Boutique Villa in Aluthgama, Sri Lanka</title>
+  <meta id="seoDesc" name="description" content="NISALA VILLA is a peaceful luxury boutique villa surrounded by a cinnamon estate in Aluthgama, Sri Lanka. Featuring two private air-conditioned cottages, swimming pool, dining, and private day-out packages." />
+  <meta name="keywords" content="Luxury Villa in Aluthgama, Private Villa in Aluthgama, Boutique Villa in Sri Lanka, Villa with Swimming Pool in Aluthgama, Private Day Out in Sri Lanka, Family Villa in Aluthgama, Accommodation in Aluthgama" />
+  <meta property="og:title" content="NISALA VILLA – Luxury Boutique Villa in Aluthgama, Sri Lanka" />
+  <meta property="og:description" content="Peaceful luxury retreat surrounded by a cinnamon estate in Aluthgama, Sri Lanka. Two private air-conditioned cottages, pool, restaurant, and private day-out packages." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/images/hero-villa.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/luxury.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Hotel",
+    "name": "NISALA VILLA",
+    "description": "A peaceful luxury boutique villa surrounded by a cinnamon estate in Aluthgama, Sri Lanka, featuring private air-conditioned cottages, swimming pool, dining, and private day-out packages.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Keppetigahalanda Rd, Puwakwatta, Darga Town",
+      "addressLocality": "Aluthgama",
+      "addressCountry": "LK"
+    },
+    "telephone": "+94 77 758 2169",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.5",
+      "reviewCount": "22"
+    },
+    "priceRange": "LKR"
+  }
+  </script>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar" id="mainNav">
+    <div class="nav-inner">
+      <a href="#home" class="brand-mark">
+        <span class="brand-name" id="navBrandName">NISALA VILLA</span>
+        <span class="brand-sub">Aluthgama · Sri Lanka</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#accommodation">Accommodation</a></li>
+        <li><a href="#rates">Rooms &amp; Rates</a></li>
+        <li><a href="#dining">Dining</a></li>
+        <li><a href="#experiences">Experiences</a></li>
+        <li><a href="#day-out">Day Out Packages</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="nav-lookup-btn" id="openLookupBtn" type="button">My Booking</button>
+        <button class="btn btn-gold btn-sm" id="navBookBtn" type="button">BOOK NOW</button>
+        <button class="mobile-toggle" id="mobileMenuBtn" type="button" aria-label="Toggle Menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. Homepage Hero -->
+  <section class="hero" id="home">
+    <div class="hero-media" id="heroMedia">
+      <img src="/images/hero-villa.jpg" alt="NISALA VILLA luxury boutique retreat in Aluthgama" id="heroImg" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge" id="heroBadge">
+        <span id="heroEyebrow">ALUTHGAMA · SRI LANKA</span>
+        <span>·</span>
+        <span id="heroGoogleBadge">&#9733; 4.5 (22 Google Reviews)</span>
+      </div>
+      <h1 id="heroTitle">Sanctuary Among the Cinnamon Groves</h1>
+      <p id="heroSubtitle">A peaceful luxury boutique villa in Aluthgama offering private air-conditioned cottages, serene poolside relaxation, and bespoke Sri Lankan hospitality.</p>
+      <div class="hero-ctas">
+        <button class="btn btn-gold" id="heroBookBtn" type="button">Book Your Stay</button>
+        <a href="#day-out" class="btn btn-outline-light">Private Day Out Packages</a>
+        <a href="#accommodation" class="btn btn-outline-light">Explore Cottages</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Availability Search Bar -->
+  <div class="container search-bar-wrap">
+    <form class="search-bar" id="availabilitySearchForm">
+      <div class="field-group">
+        <label for="searchCheckIn">Check-In</label>
+        <input type="date" id="searchCheckIn" required />
+      </div>
+      <div class="field-group">
+        <label for="searchCheckOut">Check-Out</label>
+        <input type="date" id="searchCheckOut" required />
+      </div>
+      <div class="field-group">
+        <label for="searchAdults">Adults</label>
+        <select id="searchAdults">
+          <option value="1">1 Adult</option>
+          <option value="2" selected>2 Adults</option>
+          <option value="3">3 Adults</option>
+          <option value="4">4 Adults</option>
+        </select>
+      </div>
+      <div class="field-group">
+        <label for="searchChildren">Children</label>
+        <select id="searchChildren">
+          <option value="0" selected>0 Children</option>
+          <option value="1">1 Child</option>
+          <option value="2">2 Children</option>
+        </select>
+      </div>
+      <div class="field-group">
+        <label for="searchRatePlan">Rate Plan</label>
+        <select id="searchRatePlan"></select>
+      </div>
+      <button type="submit" class="btn btn-forest">Check Availability</button>
+    </form>
+  </div>
+
+  <!-- 8. About Us & Cinnamon Estate Introduction -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-media">
+        <img src="/images/cottage-exterior.jpg" alt="Private cottage surrounded by cinnamon estate at NISALA VILLA" />
+      </div>
+      <div>
+        <div class="eyebrow">Welcome to NISALA VILLA</div>
+        <h2 class="serif" style="font-size: clamp(2rem, 3.6vw, 3rem); color: var(--forest); margin-bottom: 18px;" id="aboutTitle">Privacy, Nature &amp; Personalised Sri Lankan Hospitality</h2>
+        <p style="color: var(--muted); margin-bottom: 18px;" id="aboutStory"></p>
+        <p style="color: var(--muted);">Whether you are seeking a restorative overnight escape in our private air-conditioned cottages or hosting an exclusive daytime gathering beside our slate swimming pool, every stay at NISALA VILLA is tailored with unhurried attention.</p>
+        <div class="about-stats">
+          <div class="stat-item">
+            <strong id="statCottages">2</strong>
+            <span>Private AC Cottages</span>
+          </div>
+          <div class="stat-item">
+            <strong>8 AM – 6 PM</strong>
+            <span>Private Day Out Hours</span>
+          </div>
+          <div class="stat-item">
+            <strong id="statGoogleRating">4.5 &#9733;</strong>
+            <span id="statGoogleCount">22 Google Reviews</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Accommodation Categories -->
+  <section class="section section-beige" id="accommodation">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Accommodation</div>
+        <h2>Private Air-Conditioned Cottages</h2>
+        <p>Intimate, standalone sanctuaries nestled amidst fragrant cinnamon trees. All accommodation details, photographs, and tariffs are live-managed by our villa team.</p>
+      </div>
+      <div class="rooms-grid" id="roomsGrid"></div>
+    </div>
+  </section>
+
+  <!-- 3. Rooms & Rates -->
+  <section class="section" id="rates">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Transparent Tariffs in LKR</div>
+        <h2>Rooms, Seasonal Rates &amp; Board Plans</h2>
+        <p>Select your preferred meal plan when reserving online. Weekend, seasonal, and promotional rates calculate automatically based on your stay dates.</p>
+      </div>
+      <div class="rate-table-wrap">
+        <table class="luxury-table">
+          <thead>
+            <tr>
+              <th>Room Category</th>
+              <th>Occupancy</th>
+              <th>Standard Rate</th>
+              <th>Weekend Rate</th>
+              <th>Seasonal Rate</th>
+              <th>Promotional Rate</th>
+              <th>Extra Person</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="ratesTableBody"></tbody>
+        </table>
+      </div>
+      <div class="plans-grid" id="ratePlansGrid"></div>
+    </div>
+  </section>
+
+  <!-- 6. Day Out Packages -->
+  <section class="section section-forest" id="day-out">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Exclusive Full-Villa Sanctuary</div>
+        <h2>Private Day Out Packages</h2>
+        <p>Reserve NISALA VILLA exclusively for family gatherings, celebrations, and peaceful daytime escapes in Aluthgama.</p>
+      </div>
+      <div class="dayout-grid">
+        <div class="dayout-showcase" id="dayOutShowcase"></div>
+        <div class="dayout-form-card">
+          <h3>Reserve Your Day Out</h3>
+          <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 18px;">Check live date availability and submit your reservation instantly.</p>
+          <form id="dayOutBookingForm">
+            <div class="field-group" style="margin-bottom: 12px;">
+              <label for="dayOutPackageSelect">Package</label>
+              <select id="dayOutPackageSelect"></select>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px;">
+              <div class="field-group">
+                <label for="dayOutDate">Preferred Date</label>
+                <input type="date" id="dayOutDate" required />
+              </div>
+              <div class="field-group">
+                <label for="dayOutGuests">Number of Guests (Max 20)</label>
+                <input type="number" id="dayOutGuests" min="1" max="20" value="10" required />
+              </div>
+            </div>
+            <div class="field-group" style="margin-bottom: 12px;">
+              <label for="dayOutMealOption">Dining &amp; Meal Option</label>
+              <select id="dayOutMealOption"></select>
+            </div>
+            <div class="field-group" style="margin-bottom: 12px;">
+              <label>Optional Add-On Services</label>
+              <div id="dayOutAddonsList" style="display:flex; flex-direction:column; gap:6px; font-size:0.86rem;"></div>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px;">
+              <div class="field-group">
+                <label for="dayOutName">Full Name</label>
+                <input type="text" id="dayOutName" placeholder="Your full name" required />
+              </div>
+              <div class="field-group">
+                <label for="dayOutPhone">Telephone / WhatsApp</label>
+                <input type="tel" id="dayOutPhone" placeholder="077 ..." required />
+              </div>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px;">
+              <div class="field-group">
+                <label for="dayOutEmail">Email Address</label>
+                <input type="email" id="dayOutEmail" placeholder="you@example.com" required />
+              </div>
+              <div class="field-group">
+                <label for="dayOutPayMethod">Payment Preference</label>
+                <select id="dayOutPayMethod">
+                  <option value="pay_at_property">Pay at Property</option>
+                  <option value="bank_transfer">Bank Transfer</option>
+                  <option value="payhere_gateway">Online Payment (PayHere)</option>
+                </select>
+              </div>
+            </div>
+            <div class="field-group" style="margin-bottom: 14px;">
+              <label for="dayOutRequests">Special Arrangements</label>
+              <input type="text" id="dayOutRequests" placeholder="Celebration setup, dietary notes..." />
+            </div>
+            <div class="quote-box" style="margin-bottom: 14px;">
+              <div class="quote-line"><span>Estimated Day Out Total</span><strong id="dayOutTotalPreview">LKR 45,000</strong></div>
+            </div>
+            <div id="dayOutAlert"></div>
+            <button type="submit" class="btn btn-forest" style="width:100%;">Submit Day Out Reservation</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Dining & Restaurant -->
+  <section class="section" id="dining">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Culinary Hospitality</div>
+        <h2>Restaurant, Menus &amp; Garden BBQ</h2>
+        <p>From heritage Sri Lankan breakfasts and fresh coastal curries to lantern-lit garden BBQ evenings under the cinnamon canopy.</p>
+      </div>
+      <div class="pill-tabs" id="menuCategoryTabs"></div>
+      <div class="dining-split">
+        <div>
+          <div class="menu-grid" id="menuGrid"></div>
+        </div>
+        <div class="card-form">
+          <h3 class="serif" style="font-size:1.85rem; color:var(--forest); margin-bottom:6px;">Reserve a Dining Experience</h3>
+          <p style="font-size:0.88rem; color:var(--muted); margin-bottom:16px;">Book a restaurant table, private candlelit dinner, or garden BBQ arrangement.</p>
+          <form id="diningReservationForm">
+            <div class="field-group" style="margin-bottom:10px;">
+              <label for="dinExp">Dining Experience</label>
+              <select id="dinExp">
+                <option value="Restaurant Table">Open-Air Restaurant Pavilion</option>
+                <option value="Garden BBQ Experience">Garden Charcoal BBQ Evening</option>
+                <option value="Private Candlelit Dinner">Private Candlelit Poolside Dinner</option>
+                <option value="Sri Lankan High Tea">Ceylon High Tea &amp; Cinnamon Tasting</option>
+              </select>
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:10px;">
+              <div class="field-group">
+                <label for="dinDate">Date</label>
+                <input type="date" id="dinDate" required />
+              </div>
+              <div class="field-group">
+                <label for="dinSlot">Meal Time</label>
+                <select id="dinSlot">
+                  <option value="Breakfast (7:30 AM – 10:30 AM)">Breakfast</option>
+                  <option value="Lunch (12:30 PM – 3:00 PM)">Lunch</option>
+                  <option value="High Tea (4:00 PM – 5:30 PM)">High Tea</option>
+                  <option value="Dinner / BBQ (7:00 PM – 10:00 PM)" selected>Dinner / BBQ</option>
+                </select>
+              </div>
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:10px;">
+              <div class="field-group">
+                <label for="dinGuests">Guests</label>
+                <input type="number" id="dinGuests" min="1" max="20" value="2" required />
+              </div>
+              <div class="field-group">
+                <label for="dinPhone">Phone</label>
+                <input type="tel" id="dinPhone" placeholder="077 ..." required />
+              </div>
+            </div>
+            <div class="field-group" style="margin-bottom:10px;">
+              <label for="dinName">Guest Name</label>
+              <input type="text" id="dinName" required />
+            </div>
+            <div class="field-group" style="margin-bottom:10px;">
+              <label for="dinEmail">Email</label>
+              <input type="email" id="dinEmail" required />
+            </div>
+            <div class="field-group" style="margin-bottom:14px;">
+              <label for="dinNotes">Dietary Notes / Requests</label>
+              <input type="text" id="dinNotes" placeholder="Vegetarian, seafood preference, celebration..." />
+            </div>
+            <div id="diningAlert"></div>
+            <button type="submit" class="btn btn-forest" style="width:100%;">Request Dining Reservation</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Facilities & Experiences -->
+  <section class="section section-beige" id="experiences">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Estate Facilities &amp; Experiences</div>
+        <h2>Designed for Unhurried Privacy</h2>
+        <p>Every corner of NISALA VILLA is curated for restful stillness, tropical outdoor living, and warm personal gatherings.</p>
+      </div>
+      <div class="facilities-grid" id="facilitiesGrid"></div>
+    </div>
+  </section>
+
+  <!-- 7. Photo & Video Gallery -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Visual Journey</div>
+        <h2>Photo &amp; Video Gallery</h2>
+        <p>Explore our cottages, slate swimming pool, dining pavilion, cinnamon estate, and private celebration spaces. Click any frame to view full-screen.</p>
+      </div>
+      <div class="pill-tabs" id="galleryCategoryTabs"></div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- 9. Special Offers & Promotions -->
+  <section class="section section-beige" id="offers">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Curated Privileges</div>
+        <h2>Special Offers &amp; Seasonal Packages</h2>
+        <p>Book directly with NISALA VILLA for guaranteed best rates and exclusive seasonal privileges.</p>
+      </div>
+      <div class="offers-grid" id="offersGrid"></div>
+    </div>
+  </section>
+
+  <!-- 11. Guest Reviews -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:end; gap:20px; margin-bottom:40px;">
+        <div class="section-header" style="margin-bottom:0;">
+          <div class="eyebrow">Guest Voices</div>
+          <h2>Verified Reviews &amp; Testimonials</h2>
+          <p id="reviewsSummaryLine">Rated 4.5 out of 5 across 22 Google reviews for warmth, privacy, and peaceful hospitality.</p>
+        </div>
+        <button class="btn btn-outline" id="openReviewModalBtn" type="button">Share Your Stay Review</button>
+      </div>
+      <div class="reviews-grid" id="reviewsGrid"></div>
+    </div>
+  </section>
+
+  <!-- 10. Contact & Location -->
+  <section class="section section-beige" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Find Us in Aluthgama</div>
+        <h2>Contact &amp; Directions</h2>
+        <p>We welcome direct enquiries for private villa stays, group day-outs, and bespoke dining arrangements.</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <div style="background:var(--white); padding:28px; border-radius:var(--radius-lg); border:1px solid var(--border);">
+            <h3 class="serif" style="font-size:1.75rem; color:var(--forest); margin-bottom:14px;">NISALA VILLA</h3>
+            <p style="margin-bottom:10px;"><strong>Address:</strong> <span id="contactAddress">Keppetigahalanda Rd, Puwakwatta, Darga Town, Aluthgama, Sri Lanka</span></p>
+            <p style="margin-bottom:10px;"><strong>Telephone:</strong> <a href="tel:0777582169" id="contactPhoneLink" style="color:var(--forest); font-weight:600;">077 758 2169</a></p>
+            <p style="margin-bottom:10px;"><strong>Email:</strong> <span id="contactEmail">reservations@nisalavilla.example</span></p>
+            <p style="margin-bottom:16px; font-size:0.9rem; color:var(--muted);" id="contactDirections"></p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <a class="btn btn-forest btn-sm" id="directionsLink" href="https://www.google.com/maps/search/?api=1&query=Nisala+Villa+Keppetigahalanda+Rd+Puwakwatta+Darga+Town+Aluthgama" target="_blank" rel="noopener">Get Directions</a>
+              <a class="btn btn-gold btn-sm" id="contactWhatsappBtn" href="https://wa.me/94777582169" target="_blank" rel="noopener">Book via WhatsApp</a>
+            </div>
+            <div id="socialLinksRow" style="display:flex; gap:12px; margin-top:14px; font-size:0.86rem;"></div>
+          </div>
+          <iframe
+            id="googleMapIframe"
+            class="map-frame"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="NISALA VILLA Location Map"
+            src="https://maps.google.com/maps?q=Nisala%20Villa%20Keppetigahalanda%20Rd%20Aluthgama%20Sri%20Lanka&t=&z=14&ie=UTF8&iwloc=&output=embed">
+          </iframe>
+        </div>
+
+        <div class="card-form" style="background:var(--white);">
+          <h3 class="serif" style="font-size:1.85rem; color:var(--forest); margin-bottom:6px;">Send an Enquiry</h3>
+          <p style="font-size:0.9rem; color:var(--muted); margin-bottom:18px;">Planning a family retreat, anniversary, or custom stay? Write to our hospitality desk.</p>
+          <form id="contactEnquiryForm">
+            <div class="field-group" style="margin-bottom:12px;">
+              <label for="enqName">Full Name</label>
+              <input type="text" id="enqName" required />
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:12px;">
+              <div class="field-group">
+                <label for="enqEmail">Email</label>
+                <input type="email" id="enqEmail" required />
+              </div>
+              <div class="field-group">
+                <label for="enqPhone">Phone / WhatsApp</label>
+                <input type="tel" id="enqPhone" />
+              </div>
+            </div>
+            <div class="field-group" style="margin-bottom:12px;">
+              <label for="enqSubject">Subject</label>
+              <input type="text" id="enqSubject" placeholder="Villa Stay / Day Out / Private Event" />
+            </div>
+            <div class="field-group" style="margin-bottom:16px;">
+              <label for="enqMessage">Message</label>
+              <textarea id="enqMessage" rows="5" required placeholder="Tell us your preferred dates and any special requests..."></textarea>
+            </div>
+            <div id="enquiryAlert"></div>
+            <button type="submit" class="btn btn-forest" style="width:100%;">Send Enquiry</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 class="serif" style="font-size:1.6rem;">NISALA VILLA</h4>
+          <p style="font-size:0.88rem; margin-bottom:12px;" id="footerTagline">A Peaceful Luxury Retreat Surrounded by a Fragrant Cinnamon Estate in Aluthgama, Sri Lanka.</p>
+          <p style="font-size:0.82rem; color:rgba(255,255,255,0.65);">Keppetigahalanda Rd, Puwakwatta, Darga Town, Aluthgama · Tel: 077 758 2169</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#accommodation">Accommodation</a></li>
+            <li><a href="#rates">Rooms &amp; Rates</a></li>
+            <li><a href="#day-out">Day Out Packages</a></li>
+            <li><a href="#dining">Dining &amp; BBQ</a></li>
+            <li><a href="#experiences">Experiences</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Guest Services</h4>
+          <ul class="footer-links">
+            <li><a href="#offers">Special Offers</a></li>
+            <li><a href="#gallery">Photo &amp; Video Gallery</a></li>
+            <li><a href="#reviews">Guest Reviews</a></li>
+            <li><a href="#" id="footerLookupLink">Manage / Cancel Booking</a></li>
+            <li><a href="/admin.html">Administration Portal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Policies &amp; Check-In</h4>
+          <p style="font-size:0.84rem; margin-bottom:8px;">Check-In: <span id="footerCheckIn">2:00 PM</span> · Check-Out: <span id="footerCheckOut">11:00 AM</span></p>
+          <p style="font-size:0.8rem; color:rgba(255,255,255,0.65);" id="footerCancelPolicy"></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="footerYear"></span> NISALA VILLA, Aluthgama, Sri Lanka. All rights reserved.</span>
+        <span>Luxury Boutique Villa in Aluthgama · Private Day Out in Sri Lanka</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Concierge -->
+  <a class="whatsapp-float" id="floatingWhatsapp" href="https://wa.me/94777582169?text=Hello%20NISALA%20VILLA,%20I%20would%20like%20to%20inquire%20about%20a%20reservation." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <strong>WA</strong>
+    <span>WhatsApp Booking</span>
+  </a>
+
+  <!-- Online Booking Engine Modal -->
+  <div class="modal-backdrop" id="bookingModal">
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-close-modal="bookingModal">&times;</button>
+      <div class="eyebrow">Direct Reservations</div>
+      <h2 class="serif" style="font-size:2.1rem; color:var(--forest); margin-bottom:14px;">Book Your Stay at NISALA VILLA</h2>
+
+      <div class="booking-steps">
+        <span class="booking-step-pill active" id="stepPill1">1. Dates &amp; Cottage</span>
+        <span class="booking-step-pill" id="stepPill2">2. Services &amp; Summary</span>
+        <span class="booking-step-pill" id="stepPill3">3. Guest &amp; Payment</span>
+        <span class="booking-step-pill" id="stepPill4">4. Confirmation</span>
+      </div>
+
+      <!-- Step 1 -->
+      <div id="bookingStep1">
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:12px; margin-bottom:16px;">
+          <div class="field-group">
+            <label for="bkCheckIn">Check-In</label>
+            <input type="date" id="bkCheckIn" />
+          </div>
+          <div class="field-group">
+            <label for="bkCheckOut">Check-Out</label>
+            <input type="date" id="bkCheckOut" />
+          </div>
+          <div class="field-group">
+            <label for="bkAdults">Adults</label>
+            <select id="bkAdults">
+              <option value="1">1</option>
+              <option value="2" selected>2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="bkChildren">Children</label>
+            <select id="bkChildren">
+              <option value="0" selected>0</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="bkRatePlan">Rate Plan</label>
+            <select id="bkRatePlan"></select>
+          </div>
+        </div>
+        <div style="display:flex; gap:10px; align-items:center; margin-bottom:18px;">
+          <button class="btn btn-outline btn-sm" id="bkRefreshAvailBtn" type="button">Check Real-Time Availability</button>
+          <span id="bkAvailHint" style="font-size:0.86rem; color:var(--muted);"></span>
+        </div>
+        <div id="bkRoomsResults" style="display:grid; gap:14px;"></div>
+      </div>
+
+      <!-- Step 2 -->
+      <div id="bookingStep2" style="display:none;">
+        <div style="display:grid; grid-template-columns:1.1fr 0.9fr; gap:24px;">
+          <div>
+            <h4 class="serif" style="font-size:1.45rem; color:var(--forest); margin-bottom:10px;">Enhance Your Stay</h4>
+            <div id="bkExtrasList" style="display:grid; gap:10px; margin-bottom:18px;"></div>
+            <div class="field-group">
+              <label for="bkPromoCode">Promotional Code</label>
+              <div style="display:flex; gap:8px;">
+                <input type="text" id="bkPromoCode" placeholder="e.g. COUPLE10" />
+                <button class="btn btn-outline btn-sm" id="bkApplyPromoBtn" type="button">Apply</button>
+              </div>
+            </div>
+          </div>
+          <div class="quote-box" id="bkQuoteSummary"></div>
+        </div>
+        <div style="display:flex; justify-content:space-between; margin-top:22px;">
+          <button class="btn btn-outline btn-sm" type="button" id="bkBackTo1">Back</button>
+          <button class="btn btn-forest" type="button" id="bkGoTo3">Continue to Guest Details</button>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div id="bookingStep3" style="display:none;">
+        <form id="bkConfirmForm">
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:14px;">
+            <div class="field-group">
+              <label for="bkFullName">Full Name</label>
+              <input type="text" id="bkFullName" required />
+            </div>
+            <div class="field-group">
+              <label for="bkEmail">Email Address (for confirmation)</label>
+              <input type="email" id="bkEmail" required />
+            </div>
+            <div class="field-group">
+              <label for="bkPhone">Telephone / WhatsApp</label>
+              <input type="tel" id="bkPhone" required />
+            </div>
+            <div class="field-group">
+              <label for="bkCountry">Country / Residence</label>
+              <input type="text" id="bkCountry" value="Sri Lanka" />
+            </div>
+          </div>
+          <div class="field-group" style="margin-bottom:14px;">
+            <label for="bkRequests">Special Requests (Arrival time, dietary preferences, celebration)</label>
+            <textarea id="bkRequests" rows="2"></textarea>
+          </div>
+          <div class="field-group" style="margin-bottom:14px;">
+            <label for="bkPaymentMethod">Payment Option</label>
+            <select id="bkPaymentMethod">
+              <option value="payhere_gateway">Online Payment – Sri Lankan Payment Gateway (PayHere / Visa / Master / LankaQR)</option>
+              <option value="bank_transfer">Local Bank Transfer (Sri Lanka)</option>
+              <option value="pay_at_property">Pay at Property upon Arrival</option>
+            </select>
+          </div>
+          <div class="alert alert-success" style="font-size:0.84rem;" id="bkCancelPolicyBox"></div>
+          <div id="bkSubmitAlert"></div>
+          <div style="display:flex; justify-content:space-between; margin-top:18px;">
+            <button class="btn btn-outline btn-sm" type="button" id="bkBackTo2">Back</button>
+            <button class="btn btn-gold" type="submit">Confirm Reservation</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Step 4 -->
+      <div id="bookingStep4" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- Manage / Lookup Booking Modal -->
+  <div class="modal-backdrop" id="lookupModal">
+    <div class="modal-panel" style="width:min(680px, 95vw);">
+      <button class="modal-close" type="button" data-close-modal="lookupModal">&times;</button>
+      <div class="eyebrow">Guest Self-Service</div>
+      <h2 class="serif" style="font-size:1.95rem; color:var(--forest); margin-bottom:14px;">Manage Your Reservation</h2>
+      <form id="lookupForm" style="display:grid; grid-template-columns:1fr 1fr auto; gap:10px; align-items:end; margin-bottom:18px;">
+        <div class="field-group">
+          <label for="lkRef">Booking Reference</label>
+          <input type="text" id="lkRef" placeholder="NV-..." required />
+        </div>
+        <div class="field-group">
+          <label for="lkEmail">Guest Email</label>
+          <input type="email" id="lkEmail" placeholder="you@example.com" required />
+        </div>
+        <button class="btn btn-forest btn-sm" type="submit">Find Booking</button>
+      </form>
+      <div id="lookupResult"></div>
+    </div>
+  </div>
+
+  <!-- Room Availability Calendar Modal -->
+  <div class="modal-backdrop" id="calendarModal">
+    <div class="modal-panel" style="width:min(620px, 95vw);">
+      <button class="modal-close" type="button" data-close-modal="calendarModal">&times;</button>
+      <div class="eyebrow">Live Availability</div>
+      <h3 class="serif" id="calModalTitle" style="font-size:1.85rem; color:var(--forest); margin-bottom:8px;"></h3>
+      <p style="font-size:0.86rem; color:var(--muted);">Next 28 days availability overview. Green dates are open for direct booking.</p>
+      <div class="calendar-grid" id="calModalGrid"></div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal">
+    <div class="modal-panel" style="background:var(--forest-deep); color:var(--white); width:min(900px, 95vw); padding:20px;">
+      <button class="modal-close" type="button" data-close-modal="lightboxModal">&times;</button>
+      <div id="lightboxMedia" style="margin-bottom:12px;"></div>
+      <h4 id="lightboxTitle" class="serif" style="font-size:1.5rem; color:var(--gold-light);"></h4>
+      <p id="lightboxCaption" style="font-size:0.9rem; color:rgba(255,255,255,0.8);"></p>
+    </div>
+  </div>
+
+  <!-- Submit Review Modal -->
+  <div class="modal-backdrop" id="reviewModal">
+    <div class="modal-panel" style="width:min(560px, 95vw);">
+      <button class="modal-close" type="button" data-close-modal="reviewModal">&times;</button>
+      <div class="eyebrow">Guest Feedback</div>
+      <h3 class="serif" style="font-size:1.85rem; color:var(--forest); margin-bottom:12px;">Share Your Stay at NISALA VILLA</h3>
+      <form id="reviewSubmitForm">
+        <div class="field-group" style="margin-bottom:10px;">
+          <label for="revName">Your Name</label>
+          <input type="text" id="revName" required />
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:10px;">
+          <div class="field-group">
+            <label for="revLocation">City / Country</label>
+            <input type="text" id="revLocation" placeholder="e.g. Colombo, Sri Lanka" />
+          </div>
+          <div class="field-group">
+            <label for="revRating">Rating</label>
+            <select id="revRating">
+              <option value="5" selected>5 Stars – Exceptional</option>
+              <option value="4">4 Stars – Very Good</option>
+              <option value="3">3 Stars – Pleasant</option>
+              <option value="2">2 Stars – Fair</option>
+              <option value="1">1 Star – Poor</option>
+            </select>
+          </div>
+        </div>
+        <div class="field-group" style="margin-bottom:10px;">
+          <label for="revStayDate">Stay Date</label>
+          <input type="date" id="revStayDate" />
+        </div>
+        <div class="field-group" style="margin-bottom:14px;">
+          <label for="revText">Your Review</label>
+          <textarea id="revText" rows="4" required placeholder="Share what you enjoyed most about your cottage, pool, or hospitality..."></textarea>
+        </div>
+        <div id="reviewAlert"></div>
+        <button type="submit" class="btn btn-forest" style="width:100%;">Submit Review for Verification</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NISALA VILLA – Administration Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/admin.css" />
+</head>
+<body>
+  <!-- Login View -->
+  <div class="login-shell" id="loginView">
+    <div class="login-card">
+      <div style="text-align:center; margin-bottom:22px;">
+        <h1 class="serif" style="font-size:2.2rem; color:var(--forest);">NISALA VILLA</h1>
+        <p style="font-size:0.84rem; color:var(--muted);">Property &amp; Reservation Management Console</p>
+      </div>
+      <form id="loginForm">
+        <div class="field">
+          <label for="loginUsername">Username or Email</label>
+          <input type="text" id="loginUsername" value="admin" required />
+        </div>
+        <div class="field">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" placeholder="Enter admin password" required />
+        </div>
+        <div id="loginAlert"></div>
+        <button type="submit" class="btn btn-primary" style="width:100%; padding:12px;">Sign In to Dashboard</button>
+      </form>
+      <p style="margin-top:16px; font-size:0.78rem; color:var(--muted); text-align:center;">
+        Default credentials for initial setup: <code>admin</code> / <code>NisalaAdmin2026!</code><br/>
+        <a href="/" style="color:var(--forest); font-weight:600;">&larr; Return to Public Website</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- Dashboard Layout -->
+  <div class="admin-layout" id="appView" style="display:none;">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <h2>NISALA VILLA</h2>
+        <small>Hospitality Admin</small>
+      </div>
+      <button class="nav-btn active" data-tab="overview">A. Overview</button>
+      <button class="nav-btn" data-tab="reservations">B. Reservations</button>
+      <button class="nav-btn" data-tab="rooms">C. Rooms &amp; Blocks</button>
+      <button class="nav-btn" data-tab="rates">D. Rates &amp; Day Out</button>
+      <button class="nav-btn" data-tab="guests">E. Guests</button>
+      <button class="nav-btn" data-tab="content">F. Content, Menu &amp; Reviews</button>
+      <button class="nav-btn" data-tab="reports">G. Financial Reports</button>
+      <button class="nav-btn" data-tab="system">H. Roles, Logs &amp; Backup</button>
+      <div style="margin-top:auto; padding-top:16px; border-top:1px solid rgba(255,255,255,0.12); display:flex; flex-direction:column; gap:8px;">
+        <a href="/" target="_blank" class="btn btn-gold btn-sm">View Live Website</a>
+        <button id="logoutBtn" class="btn btn-outline btn-sm" style="background:transparent; color:#fff; border-color:rgba(255,255,255,0.3);">Sign Out</button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <div class="topbar">
+        <div>
+          <h1 class="serif" id="tabTitle" style="font-size:2rem; color:var(--forest);">Dashboard Overview</h1>
+          <p id="userBadge" style="font-size:0.82rem; color:var(--muted);"></p>
+        </div>
+        <div style="display:flex; gap:10px;">
+          <button class="btn btn-primary btn-sm" id="quickManualBookingBtn">+ Manual Booking</button>
+          <button class="btn btn-outline btn-sm" id="refreshTabBtn">Refresh</button>
+        </div>
+      </div>
+
+      <div id="tabContainer"></div>
+    </main>
+  </div>
+
+  <!-- Generic Admin Modal -->
+  <div class="modal-backdrop" id="adminModal">
+    <div class="modal-box">
+      <button type="button" id="closeAdminModal" style="position:absolute; top:14px; right:14px; width:32px; height:32px; border-radius:50%; border:1px solid var(--border); background:#FAF8F4; cursor:pointer;">&times;</button>
+      <div id="adminModalBody"></div>
+    </div>
+  </div>
+
+  <script src="/js/admin.js"></script>
+</body>
+</html>
